@@ -2,9 +2,9 @@
 
 # Astral Ordnance
 
-**147 cinematic superweapons for Minecraft Java Edition. One remote. Every strike is a short film and a permanent scar on your world.**
+**157 cinematic superweapons for Minecraft Java Edition. One remote. Every strike is a short film and a permanent scar on your world.**
 
-[Website](https://spicesfire.com/astral/) · [Download](https://github.com/SpicesFire/AstralOrdnance/releases/latest) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astral-ordnance) · [Discord](https://discord.com/invite/GTdGeVBTdy)
+[Website](https://spicesfire.com/astral/) · [All 157 weapons](https://spicesfire.com/astral/weapons/) · [Download](https://github.com/SpicesFire/AstralOrdnance/releases/latest) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/astral-ordnance) · [Discord](https://discord.com/invite/GTdGeVBTdy)
 
 | | |
 |---|---|
@@ -15,11 +15,11 @@
 
 Take the file for your loader and Minecraft version from the [latest release](https://github.com/SpicesFire/AstralOrdnance/releases/latest) and put it in your `mods` folder.
 
-| Loader | 1.20.1 | 1.21.1 | 26.3 |
-|---|---|---|---|
-| Fabric (needs [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)) | yes | yes | yes |
-| Forge | yes | yes | no |
-| NeoForge | no | yes | no |
+| Loader | 1.20.1 | 1.21.1 | 26.3 | 26.4 |
+|---|---|---|---|---|
+| Fabric (needs [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)) | yes | yes | yes | yes |
+| Forge | yes | yes | no | no |
+| NeoForge | no | yes | no | no |
 
 In multiplayer the mod is needed on the server and on every player's game.
 
